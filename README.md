@@ -2,12 +2,15 @@
 
 Official application downloads. Repository source and licensing services remain private.
 
-Latest evaluation preview: **Mac 466 / Windows 465**, published 1 December 2026.
+Latest available evaluation preview: **Mac 479**, published 2 December 2026.
 
-- [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-466/SimpleMediaServer.dmg)
-- [Windows x64 — SimpleMediaServer.exe](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-466/SimpleMediaServer.exe)
-- [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-466)
+**Windows 478:** corrected distribution packaging is awaiting native verification; its download will be added after those checks.
 
-These are evaluation previews, not show-qualified releases. The stable updater is unchanged.
+- [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-479/SimpleMediaServer.dmg)
+- [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-479)
+
+These are evaluation previews. Four-output playback timing remains unqualified; they are not show-qualified releases. The stable updater is unchanged.
+
+Includes the NDI® runtime. NDI® is a registered trademark of Vizrt NDI AB. [About NDI](https://ndi.video/).
 
 [Stable release](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/latest)
