@@ -11,7 +11,7 @@ Latest available evaluation previews: **Mac 487** and **Windows 483**, published
 - [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-487/SimpleMediaServer.dmg)
 - [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-487)
 
-These are evaluation previews. Mac 487 passed one five-minute diagnostic using explicit test flags; ordinary GUI defaults and longer endurance remain unqualified. Windows 483 timing still fails. Neither release is show-qualified. The stable updater is unchanged.
+These are evaluation previews. Mac 487 passed five- and fifteen-minute diagnostics using explicit test flags; ordinary GUI defaults and longer endurance remain unqualified. Windows 483 timing still fails. Neither release is show-qualified. The stable updater is unchanged.
 
 Includes the NDI® runtime. NDI® is a registered trademark of Vizrt NDI AB. [About NDI](https://ndi.video/).
 
