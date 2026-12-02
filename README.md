@@ -2,12 +2,12 @@
 
 Official application downloads. Repository source and licensing services remain private.
 
-Latest available evaluation preview: **Mac 479**, published 2 December 2026.
+Latest available evaluation preview: **Mac 482**, published 2 December 2026.
 
-**Windows 478:** corrected distribution packaging is awaiting native verification; its download will be added after those checks.
+**Windows 480:** the latest private candidate awaits native interaction, complete package provenance and distribution verification; its download will be added after those checks.
 
-- [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-479/SimpleMediaServer.dmg)
-- [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-479)
+- [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-482/SimpleMediaServer.dmg)
+- [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-482)
 
 These are evaluation previews. Four-output playback timing remains unqualified; they are not show-qualified releases. The stable updater is unchanged.
 
