@@ -1,18 +1,14 @@
 # SimpleMediaServer
 
-Official application downloads. Repository source and licensing services remain private.
+Official live application downloads. Application source and licensing services remain private.
 
-Latest available evaluation previews: **Mac 498** (3 December 2026) and **Windows 483** (2 December 2026).
+- **Mac Apple Silicon: 0.28.51, build498.** [Download Mac](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-498/SimpleMediaServer-Mac-0.28.51-5308-evaluation.dmg) · [Release notes and checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-498). This is the live Mac updater release.
+- **Windows x64: 0.28.50.483.** [Download Windows](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/windows-483/SimpleMediaServer-0.28.50.483-Full.exe) · [Release notes and checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/windows-483). This is the latest returned Windows distribution package; private489 has not been received for publication.
 
-**Windows 483:** the full standalone x64 package includes its .NET runtime, fixed WebView2 browser, NDI video runtime, conversion tools and component notices. Four-output timing still fails; this is an evaluation package.
+**Both downloads have known four-output timing failures and are not show-qualified. No four-hour uninterrupted playback qualification has passed.** “Live” identifies the public distribution channel, not successful show qualification. Mac is ad-hoc signed and not notarized; Windows is unsigned. Read the release notes before use.
 
-- [Windows x64 — SimpleMediaServer 0.28.50.483 Full.exe](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/windows-483/SimpleMediaServer-0.28.50.483-Full.exe)
-- [Windows validation, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/windows-483)
-- [Mac Apple Silicon — SimpleMediaServer.dmg](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-498/SimpleMediaServer-Mac-0.28.51-5308-evaluation.dmg)
-- [Preview changes, known issues and SHA256 checksums](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/tag/mac-498)
+Both packages include their NDI video runtime and conversion tools. Bundling does not prove customer network operation. NDI output is SDR video without embedded NDI audio. Physical connector EDID emulation, standard VNC and ST2110/PTP hardware timing are not provided.
 
-These are evaluation previews. Mac 498 passed native functional checks but failed the five-minute ordinary-default four-output timing test with one missed presentation slot per output; three-to-four-hour endurance and four independent physical outputs remain unqualified. Windows 483 timing still fails. Neither release is show-qualified. The stable updater is unchanged.
+[Windows FFmpeg source companion, recipes and notices](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/download/mac-479/FFmpeg-Windows-Sources.zip) remain available for the bundled open-source helpers.
 
 Includes the NDI® runtime. NDI® is a registered trademark of Vizrt NDI AB. [About NDI](https://ndi.video/).
-
-[Stable release](https://github.com/SimpleSchematics/SimpleMediaServer-Releases/releases/latest)
